@@ -193,7 +193,7 @@ def analizar(db, cfg: dict, last: dict, now=None) -> dict:
     load_kwh = counters['load_today_kwh']
     import_kwh = counters['import_today_kwh']
     grid_fraction = (min(1.0,import_kwh/load_kwh) if load_kwh and import_kwh is not None else None)
-    values = dict(day=day, when=when, current_age_min=round((time.time() if now is None else now-ts)/60,1),
+    values = dict(day=day, when=when, current_age_min=round(((time.time() if now is None else now) - ts)/60,1),
                   fresh=has_fresh_sample,
                   coverage=coverage, hour=when.hour, load_w=load_w, pv_w=pv_w,
                   soc=soc, battery_w=last.get('battery_w'),
