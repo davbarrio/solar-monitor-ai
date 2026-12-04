@@ -1,0 +1,28 @@
+DATOS SINTÉTICOS DE DEMOSTRACIÓN · NO SE HA INVOCADO QWEN
+
+☀️ BALANCE ENERGÉTICO — 20/06/2025 (hasta 16:00)
+
+ENERGÍA ACUMULADA HOY
+• Producción FV: 16.13 kWh
+• Consumo vivienda: 7.12 kWh*
+• Importada de red: 2.10 kWh*
+• Exportada: 11.11 kWh*
+• Participación de la red: ~30% del consumo (*orientativo).
+* Contadores de consumo, red y exportación pendientes de contrastar con SOLARMAN; no son datos de facturación.
+
+COMPARACIÓN CON DÍAS ANTERIORES
+• Producción hasta 16:00: -5% frente a mediana de 5 días a esa misma hora (16.91 kWh).
+• Consumo hasta 16:00: +0% frente a mediana de 5 días a esa misma hora (7.14 kWh).
+• Importación hasta 16:00: +1% frente a mediana de 5 días a esa misma hora (2.08 kWh).
+• Consumo instantáneo 348 W: +8% respecto a 324 W de mediana para esta hora (no equivale al consumo diario).
+
+POTENCIAS Y BATERÍA AHORA
+• Solar: 1436 W instantáneos; no equivalen a kWh acumulados.
+• Demanda actual: 348 W.
+• Batería: 87% SOC; por debajo del nivel que deseas para respaldo.
+• Mayor demanda registrada hoy: 1293 W (puede faltar el máximo real si hubo huecos).
+
+CALIDAD DE DATOS: 481 lecturas hoy; cobertura aproximada 67% del día completo, hueco máximo 2.0 min.
+
+RECOMENDACIONES PRIORITARIAS
+• La batería está al 87 %. Como quieres usarla de respaldo, conviene comprobar en SOLARMAN el modo de reserva y si llega al porcentaje que deseas durante el día. No cambies parámetros sin revisar el manual.
