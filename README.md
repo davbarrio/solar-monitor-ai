@@ -1,5 +1,9 @@
 # SolarMonitor AI — Local energy monitoring
 
+![SolarMonitor AI branding](docs/images/banner-dark.png)
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB) ![Release](https://img.shields.io/badge/version-1.4.1-0E7490) ![Local%20AI](https://img.shields.io/badge/AI-Ollama%20%2F%20Qwen-7755AA) ![Storage](https://img.shields.io/badge/storage-SQLite-168E98)
+
 Monitorización fotovoltaica local de solo lectura con Python, SQLite, Streamlit, Telegram y Ollama/Qwen. Proyecto personal de ingeniería de sistemas, integración IoT y desarrollo asistido por IA. La instalación original se ha desplegado y probado en un mini PC con un SOFAR HYD 5000-EP y un registrador SOLARMAN LSW3. Esta distribución pública reúne la base y las mejoras hasta v1.4.1; no es una copia del sistema de producción.
 
 ## Funcionalidades
@@ -11,20 +15,57 @@ Monitorización fotovoltaica local de solo lectura con Python, SQLite, Streamlit
 - Telegram con varios chats, gráficos y bot de consultas autorizado.
 - La alerta de rendimiento FV basada en meteorología está desactivada de fábrica; necesita datos y configuración contrastados.
 
+## Demostración visual / Visual demo
+
+**Datos sintéticos:** las visualizaciones de energía se han generado con lecturas ficticias. La vista general es una composición explicativa, no una captura de Streamlit. Las imágenes de marca son ilustraciones promocionales.
+
+### Visión general de la energía
+
+![Visualización de demostración con datos ficticios](docs/images/dashboard-demo.png)
+
+### Gráfica de producción y consumo
+
+Generada mediante la función de gráficas del proyecto con datos sintéticos.
+
+![Gráfica generada por el proyecto](docs/images/solar-chart-demo.png)
+
+### Asesor energético
+
+Extracto de la salida de Python con datos ficticios; no se ha consultado Qwen en esta demostración. [Informe completo](docs/demo-report.txt).
+
+![Extracto de informe energético sintético](docs/images/advisor-demo.png)
+
+### Telegram
+
+Fragmentos recortados de notificaciones reales, sin identificadores, horas ni mediciones.
+
+![Menú de comandos Telegram](docs/images/telegram-commands.png)
+
+![Notificación de recuperación](docs/images/telegram-recovery.png)
+
+### Interfaz real del asesor
+
+Fragmento de la interfaz Streamlit, sin lecturas del domicilio.
+
+![Controles reales del asesor energético](docs/images/advisor-controls-real.png)
+
 ## Arquitectura
 
-```mermaid
-flowchart TD
-  A[SOFAR / SOLARMAN LSW3] -->|Modbus lectura| B[monitor.py]
-  B --> C[(SQLite)]
-  B --> D[Reglas de alertas]
-  C --> E[Streamlit dashboard]
-  C --> F[Asesor energético]
-  F --> G[Ollama / Qwen local opcional]
-  C --> H[Bot Telegram]
-  D --> H
-  F --> H
-```
+![Ilustración conceptual de la arquitectura](docs/images/system-architecture-illustrated.png)
+
+Ilustración promocional del sistema: Qwen recibe contexto preparado por Python, no consulta directamente SQLite. La etiqueta «Open source» del gráfico representa una intención de distribución; todavía no se ha seleccionado una licencia. Revisar la licencia antes de publicar esta ilustración.
+
+[Diagrama técnico de referencia](docs/images/system-architecture.png)
+
+### Flujo funcional
+
+![Flujo desde adquisición a notificaciones](docs/images/end-to-end-workflow.png)
+
+La IA prioriza recomendaciones calculadas por Python; no controla el inversor. El diagrama es conceptual: el monitor evalúa las alertas independientemente del dashboard. [Fuentes SVG](docs/images/system-architecture.svg) · [Flujo SVG](docs/images/end-to-end-workflow.svg).
+
+## Identidad visual
+
+[Logotipo principal](docs/images/brand-emblem.png) · [Banner claro](docs/images/banner-light.png) · [Banner panorámico alternativo](docs/images/banner-alternative.png) · [Identidad alternativa](docs/images/brand-alternative.png). Ilustraciones promocionales, no capturas del software.
 
 ## Instalación (Windows / PowerShell)
 
@@ -77,7 +118,7 @@ Instalar Ollama y ejecutar `ollama pull qwen3:0.6b`. Activar `ai_enabled` en la 
 & .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-12 pruebas pasaron en la reconstrucción (Python 3.13, hardware y servicios simulados). No se ha repetido una prueba integral en el inversor, Telegram ni Ollama reales. Los lanzadores Windows se han generalizado, pero no se han ejecutado en Windows en esta revisión.
+12 pruebas pasaron en la reconstrucción inicial (Python 3.13, hardware y servicios simulados). La corrección posterior del cálculo de antigüedad se validó en la instalación original mediante el panel web y el bot de Telegram; el parche incluye una prueba de regresión adicional. No se ha repetido una prueba integral en el inversor, Telegram ni Ollama reales. Los lanzadores Windows se han generalizado, pero no se han ejecutado en Windows en esta revisión.
 
 ## Privacidad y limitaciones
 
