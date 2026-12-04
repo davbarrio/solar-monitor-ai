@@ -1,0 +1,22 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.ejemplo
+config.json
+# Runtime data, exports and backups
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.log
+datos/
+logs/
+informes/
+lecturas/
+exportaciones/
+backup*/
+*_backup_*
+tmp/
+.pytest_cache/
