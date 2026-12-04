@@ -3,6 +3,7 @@
 ![SolarMonitor AI branding](docs/images/banner-dark.png)
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB) ![Release](https://img.shields.io/badge/version-1.4.1-0E7490) ![Local%20AI](https://img.shields.io/badge/AI-Ollama%20%2F%20Qwen-7755AA) ![Storage](https://img.shields.io/badge/storage-SQLite-168E98)
+[![Offline tests](https://github.com/davbarrio/solar-monitor-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/davbarrio/solar-monitor-ai/actions/workflows/tests.yml)
 
 Monitorización fotovoltaica local de solo lectura con Python, SQLite, Streamlit, Telegram y Ollama/Qwen. Proyecto personal de ingeniería de sistemas, integración IoT y desarrollo asistido por IA. La instalación original se ha desplegado y probado en un mini PC con un SOFAR HYD 5000-EP y un registrador SOLARMAN LSW3. Esta distribución pública reúne la base y las mejoras hasta v1.4.1; no es una copia del sistema de producción.
 
